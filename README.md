@@ -183,6 +183,7 @@ Language servers bring IDE features (completion, diagnostics, navigation, and mo
 - [Biber](https://ctan.org/pkg/biber) - Modern bibliography processor for biblatex, with Unicode support and more flexible sorting than BibTeX. ![foss](fig/foss.svg)
 - [BiblioAudit](https://github.com/Official-Satyam-Tiwari/Reference-Architect) - Command-line tool to check, verify, and repair citations in BibTeX files across 12+ academic databases. ![mac](fig/apple.svg) ![windows](fig/windows.svg) ![linux](fig/linux.svg) ![foss](fig/foss.svg)
 - [latexci BibTeX tools](https://latexci.com/tools/bibtex) - Browser-based .bib cleaner (removes duplicates, normalizes author names, escapes special characters) plus DOI, arXiv, PubMed and ISBN to BibTeX lookups, with no install and no account. ![foss](fig/foss.svg)
+- [Frontier BibTeX Checker](https://frontierresearch.co/check/bibtex) - Browser-based `.bib` verification against 8 scholarly indexes (dblp, arXiv, OpenAlex, Crossref, Semantic Scholar, DataCite, Europe PMC, Open Library) to catch hallucinated references, broken DOIs, and arXiv preprints now published in proceedings (100 entries free; paid pass for clean `.bib`/RIS exports).
 
 ## Build Tools
 
